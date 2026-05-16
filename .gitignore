@@ -1,0 +1,4 @@
+# Discord Bot Files
+.env
+node_modules/
+*.log

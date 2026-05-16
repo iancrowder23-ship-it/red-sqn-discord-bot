@@ -1,0 +1,18 @@
+{
+  "name": "redsqn-discord-bot",
+  "version": "1.0.0",
+  "description": "RedSQN Discord bot with bulk role management and role member listing",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
